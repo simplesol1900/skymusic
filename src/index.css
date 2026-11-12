@@ -814,6 +814,15 @@ footer {
   text-transform: uppercase;
 }
 
+.footer__credit {
+  margin-top: 24px;
+  color: #77736c;
+  font-size: 8px;
+  letter-spacing: 0.15em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
 @media (max-width: 950px) {
   .shell {
     width: min(100% - 44px, 720px);
