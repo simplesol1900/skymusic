@@ -1,5 +1,10 @@
 {
-  "description": "A one-page music website that showcases an artist’s sound, releases, and updates, helping fans discover and connect with their music.",
+  "title": "Sky Music & Emerald Label",
+  "description": "Sky Music & Emerald Label provides professional music production, audio engineering, entertainment, equipment, training and event production services in Nigeria.",
+  "language": "en",
+  "icons": {
+    "icon": "/favicon.png"
+  },
   "robots": {
     "index": false
   },
