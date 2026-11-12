@@ -543,7 +543,11 @@ export default function App() {
           <span>Lagos State, Nigeria</span>
           <span>Music · Entertainment · Audio Engineering · Equipment · Event Production</span>
         </div>
-        <div className="shell footer__credit">Powered by PowerGraph Media</div>
+        <div className="shell footer__credit">
+          <a href="https://powergraphmedia.com.ng" target="_blank" rel="noreferrer">
+            Powered by PowerGraph Media
+          </a>
+        </div>
       </footer>
     </main>
   );

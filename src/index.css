@@ -823,6 +823,16 @@ footer {
   text-transform: uppercase;
 }
 
+.footer__credit a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.footer__credit a:hover {
+  color: var(--gold);
+}
+
 @media (max-width: 950px) {
   .shell {
     width: min(100% - 44px, 720px);
