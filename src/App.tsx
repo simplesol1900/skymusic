@@ -1,34 +1,181 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import skyMusicLogo from "./assets/sky-music-logo.jpg";
 
-const heroImage =
-  "https://images.unsplash.com/photo-1578183560339-2843a1d8a86c?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=85&w=1800";
-const albumImage =
-  "https://images.unsplash.com/photo-1573460532456-55c00b654160?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=85&w=900";
-
-const tracks = [
-  { title: "Fever Dream", duration: "3:48" },
-  { title: "Velvet Static", duration: "4:12" },
-  { title: "After Midnight", duration: "3:26" },
-  { title: "Slow Motion", duration: "4:03" },
+const services = [
+  {
+    number: "01",
+    title: "Music Production & Record Label Services",
+    items: [
+      "Professional music production",
+      "Artist management and development",
+      "Record label services",
+      "Music recording and studio sessions",
+      "Audio mixing and mastering",
+      "Music arrangement and composition",
+      "Music post-production",
+      "Live band management",
+      "Artist branding and development",
+    ],
+  },
+  {
+    number: "02",
+    title: "Audio Engineering & Sound Solutions",
+    items: [
+      "Professional audio engineering and live sound engineering",
+      "Sound system design and configuration",
+      "Public Address (PA) system solutions",
+      "Audio system installation",
+      "Sound reinforcement solutions",
+      "Acoustic and audio consultation",
+      "Church and auditorium sound solutions",
+    ],
+  },
+  {
+    number: "03",
+    title: "Studio Design & Installation",
+    items: [
+      "Professional recording studio design",
+      "Studio construction and setup",
+      "Acoustic treatment and soundproofing",
+      "Studio equipment installation",
+      "Home and commercial studio solutions",
+      "Recording and broadcast environment setup",
+    ],
+  },
+  {
+    number: "04",
+    title: "Musical & Audio Equipment Rental",
+    items: [
+      "Rental of professional sound equipment and musical instruments",
+      "Public Address systems, speakers, amplifiers and mixing consoles",
+      "Microphones and recording equipment",
+      "Stage lighting and event production equipment",
+      "Equipment support for churches, concerts and corporate events",
+    ],
+  },
+  {
+    number: "05",
+    title: "Sales of Musical Equipment",
+    items: [
+      "Professional audio equipment and musical instruments",
+      "Studio recording equipment",
+      "Speakers, amplifiers and mixing consoles",
+      "Stage and entertainment equipment",
+      "Audio and music production accessories",
+    ],
+  },
+  {
+    number: "06",
+    title: "Equipment Repairs & Maintenance",
+    items: [
+      "Musical and audio equipment repairs",
+      "Audio equipment servicing",
+      "Amplifier and speaker repairs",
+      "Mixing console servicing",
+      "Preventive equipment maintenance",
+      "Technical troubleshooting and support",
+    ],
+  },
+  {
+    number: "07",
+    title: "Custom Audio Fabrication",
+    items: [
+      "Custom audio equipment fabrication",
+      "Speaker cabinet design and fabrication",
+      "Specialised audio solutions",
+      "Custom equipment housing",
+      "Audio system modifications and configurations",
+    ],
+  },
+  {
+    number: "08",
+    title: "Entertainment & Event Production",
+    items: [
+      "Concert and live show production",
+      "Corporate event sound production",
+      "Church events and musical programmes",
+      "Stage and sound management",
+      "Live band and musical entertainment",
+      "Event technical production and stage lighting",
+    ],
+  },
+  {
+    number: "09",
+    title: "Training & Certification Academy",
+    items: [
+      "Music production and audio engineering training",
+      "Live sound engineering",
+      "Studio recording techniques",
+      "Music equipment operation",
+      "Music technology education",
+      "Practical technical skills development",
+      "Professional training and certification programmes",
+    ],
+  },
+  {
+    number: "10",
+    title: "Podcast & Broadcast Solutions",
+    items: [
+      "Podcast studio setup, recording and production",
+      "Radio and broadcast audio solutions",
+      "Voice-over recording",
+      "Audio editing and post-production",
+      "Broadcast equipment installation",
+      "Professional audio consultation",
+    ],
+  },
+  {
+    number: "11",
+    title: "Church Audio Consultation",
+    items: [
+      "Church sound system consultation and design",
+      "Sound equipment selection and procurement",
+      "Installation and configuration",
+      "Technical training for church media teams",
+      "Audio system optimisation",
+      "Church auditorium sound management",
+    ],
+  },
 ];
 
-const shows = [
-  { date: "18", month: "Oct", city: "London, UK", venue: "The Roundhouse" },
-  { date: "24", month: "Oct", city: "Paris, FR", venue: "Le Trianon" },
-  { date: "02", month: "Nov", city: "Berlin, DE", venue: "Columbia Theater" },
+const values = [
+  [
+    "Professionalism",
+    "We maintain professional standards in every project and service we deliver.",
+  ],
+  ["Quality", "We are committed to providing reliable products, services and technical solutions."],
+  [
+    "Innovation",
+    "We embrace new ideas, technologies and creative approaches to improve our services.",
+  ],
+  ["Integrity", "We believe in honesty, transparency and responsible business relationships."],
+  [
+    "Creativity",
+    "We encourage musical expression, originality and the development of emerging talents.",
+  ],
+  [
+    "Customer Satisfaction",
+    "Our clients' needs and satisfaction remain central to our operations.",
+  ],
 ];
 
-function PlayIcon({ pause = false }: { pause?: boolean }) {
-  return pause ? (
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" />
-    </svg>
-  ) : (
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="m8 5 11 7-11 7V5Z" fill="currentColor" />
-    </svg>
-  );
-}
+const initiatives = [
+  {
+    title: "SING OUT NIGERIA",
+    year: "Established in 2020",
+    text: "A musical competition initiative created to discover, showcase and celebrate talented singers. The platform gives aspiring and emerging vocalists opportunities to demonstrate their abilities, gain exposure, develop their musical careers and connect with the wider entertainment industry.",
+  },
+  {
+    title: "CHOIR FEST",
+    year: "Musical gathering",
+    text: "A musical gathering and entertainment initiative designed to celebrate choral music, encourage musical excellence and provide choirs with a platform to showcase their talents. The programme promotes musical creativity, collaboration, unity and appreciation of choral performances.",
+  },
+  {
+    title: "GRACIAS",
+    year: "Entertainment show",
+    text: "One of Sky Music's entertainment show initiatives, created to provide an engaging musical and entertainment experience while celebrating creativity, talent and quality musical performances.",
+  },
+];
 
 function ArrowIcon() {
   return (
@@ -38,42 +185,28 @@ function ArrowIcon() {
   );
 }
 
+function SoundMark() {
+  return (
+    <span className="sound-mark" aria-hidden="true">
+      {[13, 24, 34, 20, 29, 14, 36, 23, 16].map((height, index) => (
+        <i key={`${height}-${index}`} style={{ height }} />
+      ))}
+    </span>
+  );
+}
+
 export default function App() {
-  const [activeTrack, setActiveTrack] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [progress, setProgress] = useState(18);
   const [menuOpen, setMenuOpen] = useState(false);
-
-  useEffect(() => {
-    if (!isPlaying) return;
-    const timer = window.setInterval(() => {
-      setProgress((current) => (current >= 100 ? 0 : current + 0.25));
-    }, 200);
-    return () => window.clearInterval(timer);
-  }, [isPlaying]);
-
-  const selectTrack = (index: number) => {
-    if (index !== activeTrack) {
-      setActiveTrack(index);
-      setProgress(0);
-      setIsPlaying(true);
-      return;
-    }
-    setIsPlaying((value) => !value);
-  };
+  const [openService, setOpenService] = useState(0);
 
   return (
     <main>
       <section className="hero" id="home">
-        <img
-          className="hero__image"
-          src={heroImage}
-          alt="Musician performing under red stage lights"
-        />
-        <div className="hero__overlay" />
+        <div className="hero__glow hero__glow--one" />
+        <div className="hero__glow hero__glow--two" />
         <header className="nav shell">
-          <a className="brand" href="#home" aria-label="Noah Vale home">
-            NV<span>.</span>
+          <a className="brand" href="#home" aria-label="Sky Music & Emerald Label home">
+            <img src={skyMusicLogo} alt="Sky Music" />
           </a>
           <button
             className="menu-button"
@@ -85,213 +218,330 @@ export default function App() {
             <span />
           </button>
           <nav className={menuOpen ? "nav__links nav__links--open" : "nav__links"}>
-            <a href="#music" onClick={() => setMenuOpen(false)}>
-              Music
+            <a href="#about" onClick={() => setMenuOpen(false)}>
+              About
             </a>
-            <a href="#tour" onClick={() => setMenuOpen(false)}>
-              Tour
+            <a href="#services" onClick={() => setMenuOpen(false)}>
+              Services
             </a>
-            <a href="#story" onClick={() => setMenuOpen(false)}>
-              Story
+            <a href="#initiatives" onClick={() => setMenuOpen(false)}>
+              Initiatives
             </a>
-            <a className="nav__listen" href="#music" onClick={() => setMenuOpen(false)}>
-              Listen now
+            <a className="nav__contact" href="#contact" onClick={() => setMenuOpen(false)}>
+              Contact us <ArrowIcon />
             </a>
           </nav>
         </header>
 
         <div className="hero__content shell">
-          <div className="hero__eyebrow">
-            <span />
-            New album out now
-          </div>
-          <h1>
-            NOAH
-            <br />
-            <em>VALE</em>
-          </h1>
-          <div className="hero__bottom">
-            <button
-              className="round-play"
-              aria-label={isPlaying ? "Pause Fever Dream" : "Play Fever Dream"}
-              onClick={() => setIsPlaying((value) => !value)}
-            >
-              <PlayIcon pause={isPlaying} />
-            </button>
+          <div className="hero__copy">
+            <div className="eyebrow">
+              <span>Sky Multi System</span>
+              <i />
+              <span>Lagos, Nigeria</span>
+            </div>
+            <h1>
+              Excellence in <em>Music, Sound,</em> Entertainment & Technology
+            </h1>
             <p>
-              A new collection of midnight songs,
+              More Than Music. Excellence in Sound. Innovation in Entertainment.
               <br />
-              made for the in-between hours.
+              Creating Opportunities. Developing Talents. Delivering Excellence.
             </p>
+            <div className="hero__actions">
+              <a className="button button--gold" href="#services">
+                Explore our services <ArrowIcon />
+              </a>
+              <a className="text-link" href="#about">
+                Discover our story
+              </a>
+            </div>
+          </div>
+          <div className="hero__logo-wrap">
+            <div className="hero__logo-ring" />
+            <img src={skyMusicLogo} alt="Sky Music gold logo" />
+            <div className="hero__established">
+              <span>Established</span>
+              <strong>2019</strong>
+            </div>
           </div>
         </div>
-        <a className="scroll-cue" href="#music" aria-label="Scroll to music">
-          <span>Explore</span>
-          <i />
-        </a>
+        <div className="hero__ticker" aria-label="Company service areas">
+          <div>
+            <span>Music Production</span>
+            <i />
+            <span>Audio Engineering</span>
+            <i />
+            <span>Entertainment</span>
+            <i />
+            <span>Equipment</span>
+            <i />
+            <span>Training</span>
+            <i />
+            <span>Event Production</span>
+          </div>
+        </div>
       </section>
 
-      <section className="release section shell" id="music">
-        <div className="section-label">
+      <section className="about section shell" id="about">
+        <div className="section-kicker">
           <span>01</span>
-          Latest release
+          About the company
         </div>
-        <div className="release__grid">
-          <div className="album-art">
-            <img src={albumImage} alt="Silhouette of Noah Vale performing on stage" />
-            <span className="album-art__title">FEVER DREAM</span>
-            <span className="album-art__artist">NOAH VALE</span>
-          </div>
-          <div className="release__content">
-            <p className="kicker">The new album</p>
+        <div className="about__grid">
+          <div className="about__heading">
+            <SoundMark />
             <h2>
-              Fever <em>Dream</em>
+              Built to move the <em>industry forward.</em>
             </h2>
-            <p className="release__intro">
-              Ten songs suspended between sleep and waking. A record about distance, desire, and
-              finding beauty in the blur.
+          </div>
+          <div className="about__copy">
+            <p className="lead">
+              Sky Music & Emerald Label is a subsidiary arm of Sky Multi System, which commenced
+              full operations on 2nd November 2019 in Lagos, Nigeria.
             </p>
-
-            <div className="track-list">
-              {tracks.map((track, index) => (
-                <button
-                  className={activeTrack === index ? "track track--active" : "track"}
-                  onClick={() => selectTrack(index)}
-                  key={track.title}
-                >
-                  <span className="track__number">
-                    {activeTrack === index && isPlaying ? (
-                      <span className="equalizer" aria-label="Now playing">
-                        <i />
-                        <i />
-                        <i />
-                      </span>
-                    ) : (
-                      String(index + 1).padStart(2, "0")
-                    )}
-                  </span>
-                  <span className="track__title">{track.title}</span>
-                  <span className="track__duration">{track.duration}</span>
-                  <span className="track__play">
-                    <PlayIcon pause={activeTrack === index && isPlaying} />
-                  </span>
-                </button>
-              ))}
-            </div>
-
-            <div className="player">
-              <button
-                aria-label={isPlaying ? "Pause" : "Play"}
-                onClick={() => setIsPlaying((value) => !value)}
-              >
-                <PlayIcon pause={isPlaying} />
-              </button>
-              <div className="player__meta">
-                <strong>{tracks[activeTrack].title}</strong>
-                <span>Noah Vale</span>
-              </div>
-              <div
-                className="player__progress"
-                onClick={(event) => {
-                  const rect = event.currentTarget.getBoundingClientRect();
-                  setProgress(((event.clientX - rect.left) / rect.width) * 100);
-                }}
-                role="slider"
-                aria-label="Song progress"
-                aria-valuemin={0}
-                aria-valuemax={100}
-                aria-valuenow={Math.round(progress)}
-                tabIndex={0}
-              >
-                <i style={{ width: `${progress}%` }} />
-              </div>
-              <span className="player__time">{tracks[activeTrack].duration}</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="story section" id="story">
-        <div className="shell story__inner">
-          <div className="section-label section-label--light">
-            <span>02</span>
-            The story
-          </div>
-          <blockquote>“Music is the only place I know where time can stop completely.”</blockquote>
-          <div className="story__copy">
             <p>
-              Born by the sea and raised on old records, Noah Vale makes music for quiet rooms and
-              loud hearts.
+              Founded by Mr. Oluwole Akinpelu Omosebi, the company was established with a vision to
+              bridge the gap in the availability of quality musical services, professional audio
+              solutions, entertainment infrastructure and musical equipment within Nigeria's growing
+              entertainment industry.
             </p>
-            <a href="#tour">
-              See Noah live <ArrowIcon />
-            </a>
+            <p>
+              Over the years, Sky Music & Emerald Label has evolved from an equipment rental
+              business into a comprehensive music, entertainment and technical solutions company,
+              providing services to individuals, artists, churches, corporate organisations, event
+              planners, institutions and other stakeholders in the entertainment industry.
+            </p>
+          </div>
+        </div>
+        <div className="about__stats">
+          <div>
+            <strong>2019</strong>
+            <span>Operations commenced</span>
+          </div>
+          <div>
+            <strong>11</strong>
+            <span>Core service areas</span>
+          </div>
+          <div>
+            <strong>2</strong>
+            <span>States of operation</span>
+          </div>
+          <div>
+            <strong>Sky</strong>
+            <span>Parent: Sky Multi System</span>
           </div>
         </div>
       </section>
 
-      <section className="tour section shell" id="tour">
-        <div className="section-label">
-          <span>03</span>
-          Live dates
+      <section className="purpose section">
+        <div className="shell purpose__grid">
+          <article>
+            <span>Our vision</span>
+            <h3>Internationally recognised.</h3>
+            <p>
+              To become a leading and internationally recognised music, entertainment and audio
+              technology company, providing innovative solutions, developing musical talents and
+              creating opportunities for individuals and organisations within the global
+              entertainment industry.
+            </p>
+          </article>
+          <article>
+            <span>Our mission</span>
+            <h3>Exceptional solutions.</h3>
+            <p>
+              To deliver exceptional music, sound, entertainment and technical solutions through
+              professionalism, innovation, affordability and quality service delivery. We are
+              committed to empowering artists, supporting churches, equipping entertainment
+              professionals and providing reliable musical infrastructure while creating platforms
+              that discover, develop and celebrate musical talents.
+            </p>
+          </article>
         </div>
-        <div className="tour__heading">
+      </section>
+
+      <section className="services section shell" id="services">
+        <div className="section-kicker">
+          <span>02</span>
+          Our core services
+        </div>
+        <div className="services__heading">
           <h2>
-            On the <em>road</em>
+            Complete solutions for <em>sound & entertainment.</em>
           </h2>
-          <p>Fever Dream Tour · Autumn 2025</p>
+          <p>
+            Creativity, technical expertise, professional service delivery and a commitment to
+            excellence.
+          </p>
         </div>
-        <div className="shows">
-          {shows.map((show) => (
-            <article className="show" key={show.city}>
-              <div className="show__date">
-                <strong>{show.date}</strong>
-                <span>{show.month}</span>
-              </div>
-              <div className="show__location">
-                <h3>{show.city}</h3>
-                <p>{show.venue}</p>
-              </div>
-              <button onClick={() => window.alert(`Tickets for ${show.city} coming soon.`)}>
-                Tickets <ArrowIcon />
+        <div className="service-list">
+          {services.map((service, index) => (
+            <article
+              className={openService === index ? "service service--open" : "service"}
+              key={service.title}
+            >
+              <button
+                onClick={() => setOpenService(openService === index ? -1 : index)}
+                aria-expanded={openService === index}
+              >
+                <span>{service.number}</span>
+                <h3>{service.title}</h3>
+                <i>{openService === index ? "−" : "+"}</i>
               </button>
+              <div className="service__details">
+                <ul>
+                  {service.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
             </article>
           ))}
         </div>
       </section>
 
-      <footer>
-        <div className="shell footer__inner">
-          <div>
-            <a className="brand" href="#home">
-              NV<span>.</span>
-            </a>
-            <p>Stay close. New music is coming.</p>
+      <section className="initiatives section" id="initiatives">
+        <div className="shell">
+          <div className="section-kicker section-kicker--dark">
+            <span>03</span>
+            Entertainment initiatives
           </div>
-          <form
-            onSubmit={(event) => {
-              event.preventDefault();
-              window.alert("You're on the list.");
-              event.currentTarget.reset();
-            }}
-          >
-            <label htmlFor="email">Join the mailing list</label>
-            <div>
-              <input id="email" type="email" placeholder="YOUR EMAIL ADDRESS" required />
-              <button aria-label="Subscribe" type="submit">
-                <ArrowIcon />
-              </button>
-            </div>
-          </form>
-          <div className="socials">
-            <a href="#instagram">Instagram</a>
-            <a href="#spotify">Spotify</a>
-            <a href="#youtube">YouTube</a>
+          <div className="initiatives__heading">
+            <h2>
+              Platforms where talent can <em>shine.</em>
+            </h2>
+            <p>
+              Beyond commercial music and technical services, Sky Music & Emerald Label contributes
+              to the development and promotion of musical talents through competitions, festivals
+              and entertainment programmes.
+            </p>
+          </div>
+          <div className="initiative-grid">
+            {initiatives.map((initiative, index) => (
+              <article key={initiative.title}>
+                <div className="initiative__number">{String(index + 1).padStart(2, "0")}</div>
+                <span>{initiative.year}</span>
+                <h3>{initiative.title}</h3>
+                <p>{initiative.text}</p>
+              </article>
+            ))}
           </div>
         </div>
-        <div className="shell footer__legal">
-          <span>© 2025 Noah Vale</span>
-          <span>Independent artist</span>
+      </section>
+
+      <section className="values section shell">
+        <div className="section-kicker">
+          <span>04</span>
+          Our core values
+        </div>
+        <div className="values__layout">
+          <div>
+            <h2>
+              The standards behind <em>every project.</em>
+            </h2>
+            <p>
+              Quality music and entertainment require more than talent; they require the right
+              equipment, technical expertise, professional management and an environment that
+              supports creativity.
+            </p>
+          </div>
+          <div className="values__list">
+            {values.map(([title, text], index) => (
+              <article key={title}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <div>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="operations section">
+        <div className="shell operations__grid">
+          <div>
+            <div className="section-kicker section-kicker--dark">
+              <span>05</span>
+              Operations & leadership
+            </div>
+            <h2>
+              Lagos roots.
+              <br />
+              <em>Growing reach.</em>
+            </h2>
+          </div>
+          <div className="operations__cards">
+            <article>
+              <span>Founder</span>
+              <h3>Mr. Oluwole Akinpelu Omosebi</h3>
+              <p>
+                His vision led to the establishment of a company focused on providing quality
+                musical services, professional equipment solutions and entertainment opportunities.
+              </p>
+            </article>
+            <article>
+              <span>Additional branch</span>
+              <h3>Sky Music Event – Ogun State</h3>
+              <p>
+                Established to extend the company's event production and entertainment services into
+                Ogun State, focusing on professional sound solutions, musical equipment, event
+                support and entertainment production.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="contact section" id="contact">
+        <div className="shell contact__grid">
+          <div>
+            <div className="section-kicker section-kicker--dark">
+              <span>06</span>
+              Start a conversation
+            </div>
+            <h2>
+              Let's create something <em>excellent.</em>
+            </h2>
+            <p>
+              Professional music, sound, entertainment and technical solutions from Lagos, Nigeria.
+            </p>
+          </div>
+          <div className="contact__details">
+            <a href="mailto:Skymusic.emerald@gmail.com">
+              <span>Email</span>
+              <strong>Skymusic.emerald@gmail.com</strong>
+              <ArrowIcon />
+            </a>
+            <a href="tel:08179392025">
+              <span>Telephone</span>
+              <strong>081-7939-2025</strong>
+              <ArrowIcon />
+            </a>
+            <a href="tel:08023628382">
+              <span>Telephone</span>
+              <strong>080-23628-382</strong>
+              <ArrowIcon />
+            </a>
+            <div>
+              <span>Social media</span>
+              <strong>@Skymusic_emerald</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div className="shell footer__top">
+          <img src={skyMusicLogo} alt="Sky Music" />
+          <p>A subsidiary of Sky Multi System</p>
+          <a href="#home">Back to top ↑</a>
+        </div>
+        <div className="shell footer__bottom">
+          <span>Sky Music & Emerald Label</span>
+          <span>Lagos State, Nigeria</span>
+          <span>Music · Entertainment · Audio Engineering · Equipment · Event Production</span>
         </div>
       </footer>
     </main>
