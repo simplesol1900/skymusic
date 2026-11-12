@@ -1,1 +1,10 @@
-{}
+{
+  "description": "A one-page music website that showcases an artist’s sound, releases, and updates, helping fans discover and connect with their music.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
