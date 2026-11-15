@@ -286,7 +286,7 @@ export default function App() {
       <section className="about section shell" id="about">
         <div className="section-kicker">
           <span>01</span>
-          About the company
+          About Sky Music & Emerald Label
         </div>
         <div className="about__grid">
           <div className="about__heading">
@@ -297,20 +297,28 @@ export default function App() {
           </div>
           <div className="about__copy">
             <p className="lead">
-              Sky Music & Emerald Label is a subsidiary arm of Sky Multi System, which commenced
-              full operations on 2nd November 2019 in Lagos, Nigeria.
+              Sky Music & Emerald Label is an independent music label, publishing and promotion
+              company dedicated to discovering, developing and promoting musical talents while
+              delivering professional solutions across the music and entertainment industry.
             </p>
             <p>
-              Founded by Mr. Oluwole Akinpelu Omosebi, the company was established with a vision to
-              bridge the gap in the availability of quality musical services, professional audio
-              solutions, entertainment infrastructure and musical equipment within Nigeria's growing
-              entertainment industry.
+              Our areas of operation include music production, artist management, music publishing,
+              artist promotion, audio engineering, studio services, sound equipment rental and
+              sales, equipment maintenance, event production and music training.
             </p>
             <p>
-              Over the years, Sky Music & Emerald Label has evolved from an equipment rental
-              business into a comprehensive music, entertainment and technical solutions company,
-              providing services to individuals, artists, churches, corporate organisations, event
-              planners, institutions and other stakeholders in the entertainment industry.
+              Through our entertainment initiatives, including SING OUT Nigeria, Choir Fest and
+              Gracias, alongside our Sky Music Event branch in Ogun State, we create platforms that
+              celebrate musical excellence, promote emerging talents and expand opportunities within
+              the entertainment industry.
+            </p>
+            <p>
+              Driven by creativity, innovation and professionalism, we are committed to advancing
+              music, empowering artists and delivering quality entertainment solutions.
+            </p>
+            <p className="about__tagline">
+              SKY MUSIC & EMERALD LABEL – More Than Music. Excellence in Sound. Innovation in
+              Entertainment.
             </p>
           </div>
         </div>

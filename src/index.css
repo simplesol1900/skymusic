@@ -409,6 +409,16 @@ h2 {
   line-height: 1.65;
 }
 
+.about__copy .about__tagline {
+  margin-top: 31px;
+  padding-top: 24px;
+  border-top: 1px solid #c9c4b8;
+  color: var(--deep-gold);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
 .about__stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
