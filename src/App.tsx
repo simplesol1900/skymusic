@@ -569,6 +569,11 @@ export default function App() {
               <strong>@SkyMusicEmerald</strong>
               <ArrowIcon />
             </a>
+            <a href="https://www.facebook.com/share/1CGsePL3qQ/" target="_blank" rel="noreferrer">
+              <span>Facebook</span>
+              <strong>Sky Music & Emerald Label</strong>
+              <ArrowIcon />
+            </a>
           </div>
         </div>
       </section>
