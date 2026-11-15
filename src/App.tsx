@@ -522,20 +522,53 @@ export default function App() {
               <strong>Skymusic.emerald@gmail.com</strong>
               <ArrowIcon />
             </a>
+            <a href="mailto:skymusic355@gmail.com">
+              <span>Email</span>
+              <strong>skymusic355@gmail.com</strong>
+              <ArrowIcon />
+            </a>
             <a href="tel:08179392025">
               <span>Telephone</span>
               <strong>081-7939-2025</strong>
               <ArrowIcon />
             </a>
-            <a href="tel:08023628382">
+            <a href="tel:08168641392">
               <span>Telephone</span>
-              <strong>080-23628-382</strong>
+              <strong>08168641392</strong>
               <ArrowIcon />
             </a>
-            <div>
-              <span>Social media</span>
-              <strong>@Skymusic_emerald</strong>
-            </div>
+            <a
+              href="https://youtube.com/@skymusic_ng?si=KkB-EBuMjzvz_hHH"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>YouTube</span>
+              <strong>@skymusic_ng</strong>
+              <ArrowIcon />
+            </a>
+            <a
+              href="https://www.instagram.com/skymusic_emerald?dlrf=MWk3azB1cnJzaXkzMQ=="
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>Instagram</span>
+              <strong>@skymusic_emerald</strong>
+              <ArrowIcon />
+            </a>
+            <a
+              href="https://www.tiktok.com/@skymusic2019?_r=1&_t=ZS-9BLeEtzF28H"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>TikTok</span>
+              <strong>@skymusic2019</strong>
+              <ArrowIcon />
+            </a>
+            <a href="https://x.com/SkyMusicEmerald" target="_blank" rel="noreferrer">
+              <span>Twitter</span>
+              <strong>@SkyMusicEmerald</strong>
+              <ArrowIcon />
+            </a>
           </div>
         </div>
       </section>
