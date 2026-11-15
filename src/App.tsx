@@ -236,7 +236,7 @@ export default function App() {
         <div className="hero__content shell">
           <div className="hero__copy">
             <div className="eyebrow">
-              <span>Sky Multi System</span>
+              <span>Sky music & emerald</span>
               <i />
               <span>Lagos, Nigeria</span>
             </div>
