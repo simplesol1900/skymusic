@@ -337,7 +337,7 @@ export default function App() {
           </div>
           <div>
             <strong>Sky</strong>
-            <span>Parent: Sky Multi System</span>
+            <span>Music & Emerald Label</span>
           </div>
         </div>
       </section>
@@ -581,7 +581,7 @@ export default function App() {
       <footer>
         <div className="shell footer__top">
           <img src={skyMusicLogo} alt="Sky Music" />
-          <p>A subsidiary of Sky Multi System</p>
+          <p>Sky Music & Emerald Label</p>
           <a href="#home">Back to top ↑</a>
         </div>
         <div className="shell footer__bottom">
