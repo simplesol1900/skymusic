@@ -517,14 +517,19 @@ export default function App() {
             </p>
           </div>
           <div className="contact__details">
-            <a href="mailto:Skymusic.emerald@gmail.com">
+            <a href="mailto:Ceo@skymusic">
               <span>Email</span>
-              <strong>Skymusic.emerald@gmail.com</strong>
+              <strong>Ceo@skymusic</strong>
               <ArrowIcon />
             </a>
-            <a href="mailto:skymusic355@gmail.com">
+            <a href="mailto:Info@skymusic">
               <span>Email</span>
-              <strong>skymusic355@gmail.com</strong>
+              <strong>Info@skymusic</strong>
+              <ArrowIcon />
+            </a>
+            <a href="mailto:contact@skymusic">
+              <span>Email</span>
+              <strong>contact@skymusic</strong>
               <ArrowIcon />
             </a>
             <a href="tel:08179392025">
