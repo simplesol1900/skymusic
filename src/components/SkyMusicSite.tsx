@@ -234,6 +234,13 @@ export default function SkyMusicSite() {
             <Link href="/gallery" onClick={() => setMenuOpen(false)}>
               Gallery
             </Link>
+            <Link
+              className="nav__admin"
+              href="/admin/collections/gallery-entries/create"
+              onClick={() => setMenuOpen(false)}
+            >
+              Admin upload
+            </Link>
             <a className="nav__contact" href="#contact" onClick={() => setMenuOpen(false)}>
               Contact us <ArrowIcon />
             </a>

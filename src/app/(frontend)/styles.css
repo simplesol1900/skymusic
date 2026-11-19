@@ -139,6 +139,10 @@ html {
   border: 1px solid rgba(220, 174, 63, 0.5);
 }
 
+.nav__links .nav__admin {
+  color: var(--gold);
+}
+
 .nav__contact svg,
 .button svg,
 .contact__details svg {
@@ -831,6 +835,10 @@ footer {
   color: var(--gold);
 }
 
+.gallery-nav nav .gallery-nav__admin {
+  color: var(--gold);
+}
+
 .gallery-hero {
   padding-top: 110px;
   padding-bottom: 100px;
@@ -976,6 +984,12 @@ footer {
   letter-spacing: 0.16em;
   text-decoration: none;
   text-transform: uppercase;
+}
+
+.gallery-empty__actions {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
 }
 
 .gallery-footer {
@@ -1180,6 +1194,10 @@ footer {
     font-size: 8px;
   }
 
+  .gallery-nav nav a:not(.gallery-nav__admin) {
+    display: none;
+  }
+
   .gallery-hero {
     padding-top: 80px;
     padding-bottom: 70px;
@@ -1201,6 +1219,12 @@ footer {
 
   .gallery-card--wide .gallery-card__image {
     aspect-ratio: 4 / 5;
+  }
+
+  .gallery-empty__actions {
+    align-items: center;
+    flex-direction: column;
+    gap: 18px;
   }
 
   .gallery-footer > div {
