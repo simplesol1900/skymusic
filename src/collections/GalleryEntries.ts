@@ -1,0 +1,72 @@
+import { revalidateTag } from 'next/cache'
+import type {
+  CollectionAfterChangeHook,
+  CollectionAfterDeleteHook,
+  CollectionConfig,
+} from 'payload'
+
+const refreshGalleryAfterChange: CollectionAfterChangeHook = ({ doc, req }) => {
+  if (!req.context.disableRevalidate) {
+    revalidateTag('gallery', 'max')
+  }
+  return doc
+}
+
+const refreshGalleryAfterDelete: CollectionAfterDeleteHook = ({ doc, req }) => {
+  if (!req.context.disableRevalidate) {
+    revalidateTag('gallery', 'max')
+  }
+  return doc
+}
+
+export const GalleryEntries: CollectionConfig = {
+  slug: 'gallery-entries',
+  labels: {
+    singular: 'Gallery image',
+    plural: 'Gallery images',
+  },
+  admin: {
+    useAsTitle: 'title',
+    group: 'Website',
+    description: 'Upload and arrange images shown on the public gallery page.',
+    defaultColumns: ['title', 'image', 'eventDate', 'updatedAt'],
+  },
+  access: {
+    read: () => true,
+    create: ({ req }) => Boolean(req.user),
+    update: ({ req }) => Boolean(req.user),
+    delete: ({ req }) => Boolean(req.user),
+  },
+  orderable: true,
+  hooks: {
+    afterChange: [refreshGalleryAfterChange],
+    afterDelete: [refreshGalleryAfterDelete],
+  },
+  fields: [
+    {
+      name: 'title',
+      type: 'text',
+      required: true,
+    },
+    {
+      name: 'image',
+      type: 'upload',
+      relationTo: 'media',
+      required: true,
+    },
+    {
+      name: 'caption',
+      type: 'textarea',
+    },
+    {
+      name: 'eventDate',
+      type: 'date',
+      admin: {
+        position: 'sidebar',
+        date: {
+          pickerAppearance: 'dayOnly',
+        },
+      },
+    },
+  ],
+}
