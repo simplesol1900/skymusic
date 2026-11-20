@@ -139,7 +139,7 @@ html {
   border: 1px solid rgba(220, 174, 63, 0.5);
 }
 
-.nav__links .nav__admin {
+.nav__links .nav__staff {
   color: var(--gold);
 }
 
@@ -835,7 +835,7 @@ footer {
   color: var(--gold);
 }
 
-.gallery-nav nav .gallery-nav__admin {
+.gallery-nav nav .gallery-nav__staff {
   color: var(--gold);
 }
 
@@ -1627,7 +1627,7 @@ footer {
     font-size: 8px;
   }
 
-  .gallery-nav nav a:not(.gallery-nav__admin) {
+  .gallery-nav nav a:not(.gallery-nav__staff) {
     display: none;
   }
 

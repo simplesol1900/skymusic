@@ -31,8 +31,8 @@ export default async function BlogPage() {
           <Link href="/">Home</Link>
           <Link href="/gallery">Gallery</Link>
           <Link href="/#contact">Contact</Link>
-          <Link className="gallery-nav__admin" href="/admin/collections/posts/create">
-            Write a post
+          <Link className="gallery-nav__staff" href="/staff/login">
+            Staff login
           </Link>
         </nav>
       </header>
@@ -102,7 +102,7 @@ export default async function BlogPage() {
             <p>Publish images, announcements and articles from the protected Admin area.</p>
             <div className="gallery-empty__actions">
               <Link href="/">Return home</Link>
-              <Link href="/admin/collections/posts/create">Write the first post</Link>
+              <Link href="/staff/login">Staff login</Link>
             </div>
           </div>
         )}

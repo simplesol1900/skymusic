@@ -53,8 +53,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Link href="/">Home</Link>
           <Link href="/blog">All stories</Link>
           <Link href="/gallery">Gallery</Link>
-          <Link className="gallery-nav__admin" href={`/admin/collections/posts/${post.id}`}>
-            Edit post
+          <Link className="gallery-nav__staff" href="/staff/login">
+            Staff login
           </Link>
         </nav>
       </header>

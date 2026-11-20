@@ -24,8 +24,8 @@ export default async function GalleryPage() {
           <Link href="/blog">Blog</Link>
           <Link href="/#about">About</Link>
           <Link href="/#contact">Contact</Link>
-          <Link className="gallery-nav__admin" href="/admin/collections/gallery-entries/create">
-            Admin upload
+          <Link className="gallery-nav__staff" href="/staff/login">
+            Staff login
           </Link>
         </nav>
       </header>
@@ -93,7 +93,7 @@ export default async function GalleryPage() {
             <p>Visit again soon to see photos from our performances, events and productions.</p>
             <div className="gallery-empty__actions">
               <Link href="/">Return home</Link>
-              <Link href="/admin/collections/gallery-entries/create">Upload an image</Link>
+              <Link href="/staff/login">Staff login</Link>
             </div>
           </div>
         )}
