@@ -13,16 +13,21 @@ const description =
 const favicon = makeSiteSettings.icons?.icon ?? '/favicon.svg'
 const socialImage = makeSiteSettings.openGraph?.image
 const googleAnalyticsId = sanitizeHtmlAttribute(makeSiteSettings.analytics?.googleAnalyticsId)
+const canonicalSiteURL = 'https://skymusic.name.ng'
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
+  metadataBase: new URL(canonicalSiteURL),
   title,
   description,
+  alternates: {
+    canonical: '/',
+  },
   robots: makeSiteSettings.robots?.index === false ? { follow: false, index: false } : undefined,
   icons: favicon ? { icon: favicon } : undefined,
   openGraph: {
     title,
     description,
+    url: canonicalSiteURL,
     images: socialImage ? [socialImage] : undefined,
   },
   twitter: socialImage
