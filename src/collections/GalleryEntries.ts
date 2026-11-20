@@ -33,9 +33,12 @@ export const GalleryEntries: CollectionConfig = {
   },
   access: {
     read: () => true,
-    create: ({ req }) => Boolean(req.user),
-    update: ({ req }) => Boolean(req.user),
-    delete: ({ req }) => Boolean(req.user),
+    create: ({ req }) =>
+      req.user?.collection === 'admins' || req.user?.collection === 'staff-users',
+    update: ({ req }) =>
+      req.user?.collection === 'admins' || req.user?.collection === 'staff-users',
+    delete: ({ req }) =>
+      req.user?.collection === 'admins' || req.user?.collection === 'staff-users',
   },
   hooks: {
     afterChange: [refreshGalleryAfterChange],

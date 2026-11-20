@@ -7,6 +7,12 @@ export const Media: CollectionConfig = {
   slug: 'media',
   access: {
     read: () => true,
+    create: ({ req }) =>
+      req.user?.collection === 'admins' || req.user?.collection === 'staff-users',
+    update: ({ req }) =>
+      req.user?.collection === 'admins' || req.user?.collection === 'staff-users',
+    delete: ({ req }) =>
+      req.user?.collection === 'admins' || req.user?.collection === 'staff-users',
   },
   fields: [
     {

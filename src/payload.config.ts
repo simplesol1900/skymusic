@@ -9,6 +9,7 @@ import { Folders } from './collections/Folders'
 import { Tags } from './collections/Tags'
 import { GalleryEntries } from './collections/GalleryEntries'
 import { Posts } from './collections/Posts'
+import { StaffUsers } from './collections/StaffUsers'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -32,7 +33,7 @@ export default buildFigmaConfig({
     fallbackLanguage: 'en',
     supportedLanguages: { en: adminLanguage },
   },
-  collections: [Admins, Media, Folders, Tags, GalleryEntries, Posts],
+  collections: [Admins, Media, Folders, Tags, GalleryEntries, Posts, StaffUsers],
   typescript: {
     outputFile: path.resolve(dirname, 'payload-types.ts'),
   },

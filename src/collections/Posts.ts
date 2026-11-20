@@ -32,8 +32,8 @@ const refreshPostAfterDelete: CollectionAfterDeleteHook = ({ doc, req }) => {
   return doc
 }
 
-const isAdmin = ({ req }: { req: { user?: { collection?: string } | null } }) =>
-  req.user?.collection === 'admins'
+const canManageContent = ({ req }: { req: { user?: { collection?: string } | null } }) =>
+  req.user?.collection === 'admins' || req.user?.collection === 'staff-users'
 
 export const Posts: CollectionConfig = {
   slug: 'posts',
@@ -49,16 +49,18 @@ export const Posts: CollectionConfig = {
   },
   access: {
     read: ({ req }) => {
-      if (req.user?.collection === 'admins') return true
+      if (req.user?.collection === 'admins' || req.user?.collection === 'staff-users') {
+        return true
+      }
       return {
         _status: {
           equals: 'published',
         },
       }
     },
-    create: isAdmin,
-    update: isAdmin,
-    delete: isAdmin,
+    create: canManageContent,
+    update: canManageContent,
+    delete: canManageContent,
   },
   versions: {
     drafts: true,
