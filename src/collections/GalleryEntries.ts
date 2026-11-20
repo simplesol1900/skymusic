@@ -37,12 +37,18 @@ export const GalleryEntries: CollectionConfig = {
     update: ({ req }) => Boolean(req.user),
     delete: ({ req }) => Boolean(req.user),
   },
-  orderable: true,
   hooks: {
     afterChange: [refreshGalleryAfterChange],
     afterDelete: [refreshGalleryAfterDelete],
   },
   fields: [
+    {
+      name: '_order',
+      type: 'text',
+      admin: {
+        hidden: true,
+      },
+    },
     {
       name: 'title',
       type: 'text',

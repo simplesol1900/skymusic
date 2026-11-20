@@ -21,6 +21,7 @@ export default async function GalleryPage() {
         </Link>
         <nav aria-label="Gallery navigation">
           <Link href="/">Home</Link>
+          <Link href="/blog">Blog</Link>
           <Link href="/#about">About</Link>
           <Link href="/#contact">Contact</Link>
           <Link className="gallery-nav__admin" href="/admin/collections/gallery-entries/create">

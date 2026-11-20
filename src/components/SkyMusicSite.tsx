@@ -234,6 +234,9 @@ export default function SkyMusicSite() {
             <Link href="/gallery" onClick={() => setMenuOpen(false)}>
               Gallery
             </Link>
+            <Link href="/blog" onClick={() => setMenuOpen(false)}>
+              Blog
+            </Link>
             <Link
               className="nav__admin"
               href="/admin/collections/gallery-entries/create"

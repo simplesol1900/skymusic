@@ -22,6 +22,7 @@ export const Media: CollectionConfig = {
       ({ doc, req }) => {
         if (!req.context.disableRevalidate) {
           revalidateTag('gallery', 'max')
+          revalidateTag('blog-posts', 'max')
         }
         return doc
       },
@@ -30,6 +31,7 @@ export const Media: CollectionConfig = {
       ({ doc, req }) => {
         if (!req.context.disableRevalidate) {
           revalidateTag('gallery', 'max')
+          revalidateTag('blog-posts', 'max')
         }
         return doc
       },
